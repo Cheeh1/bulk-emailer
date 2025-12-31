@@ -1,0 +1,12 @@
+Subject: {{first_name}}, thought this might interest you
+
+Hey {{first_name}},
+
+I noticed {{custom_note}} at {{company}}.
+
+I work with teams similar to yours to enhance {{value_prop}} — usually seeing results within the first few weeks.
+
+Mind if I share a quick idea?
+
+Cheers,
+{{sender_name}}

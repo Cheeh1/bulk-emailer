@@ -1,0 +1,12 @@
+Subject: Quick question, {{first_name}}
+
+Hi {{first_name}},
+
+I came across {{company}} and noticed {{custom_note}}.
+
+We've helped teams like yours improve {{value_prop}} without disrupting existing workflows.
+
+Would you be open to a short conversation?
+
+Best,
+{{sender_name}}

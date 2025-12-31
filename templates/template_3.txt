@@ -1,0 +1,13 @@
+Subject: Quick question about {{company}}
+
+Hi {{first_name}},
+
+I noticed {{custom_note}} and wanted to reach out.
+
+We work with app developers to improve their publishing reach and user acquisition. Based on what I've seen with {{company}}, I think there might be a good fit here.
+
+Would you be open to a brief chat this week to explore this?
+
+Best regards,
+{{sender_name}}
+Vertex Global
